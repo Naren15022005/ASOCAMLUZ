@@ -1,6 +1,6 @@
 // Modal de contacto: abre con cualquier disparador [data-contact]
 // y envía el mensaje abriendo el cliente de correo (sin backend).
-const DESTINO = 'contacto@asocamluz.org';
+const DESTINO = 'contacto@asocanluz.org';
 
 export function initContact() {
   const modal = document.getElementById('cmodal');
@@ -42,7 +42,7 @@ export function initContact() {
     const tel = (d.get('telefono') || '').toString().trim();
     const msg = (d.get('mensaje') || '').toString().trim();
 
-    const asunto = `Mensaje de ${nombre || 'la web'} · ASOCAMLUZ`;
+    const asunto = `Mensaje de ${nombre || 'la web'} · ASOCANLUZ`;
     const cuerpo =
       `Nombre: ${nombre}\n` +
       `Correo: ${correo}\n` +

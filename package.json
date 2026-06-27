@@ -1,7 +1,7 @@
 {
-  "name": "asocamluz",
+  "name": "asocanluz",
   "version": "1.0.0",
-  "description": "Historia de ASOCAMLUZ con el Fondo Emprender del SENA",
+  "description": "Historia de ASOCANLUZ con el Fondo Emprender del SENA",
   "type": "module",
   "scripts": {
     "dev": "vite",

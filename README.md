@@ -1,4 +1,4 @@
-# ASOCAMLUZ
+# ASOCANLUZ
 
 Web para la asociación campesina con agradecimientos al SENA y Fondo Emprender.
 
