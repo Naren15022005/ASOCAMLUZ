@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>De la semilla a la empresa · La historia de ASOCAMLUZ con el Fondo Emprender</title>
+<meta name="description" content="La historia de cómo el Fondo Emprender del SENA transformó a una asociación campesina. Fotos, videos y testimonios de los emprendimientos que nacieron del campo." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Zilla+Slab:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/src/css/main.css">
+</head>
+<body>
+
+<!-- ============ SPRITE DE ICONOS ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></symbol>
+  <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.76-2.02-2-2H4c-1.25 0-2 .75-2 1.97V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .01-1 1.03V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.76-2.02-2-2h-4c-1.25 0-2 .75-2 1.97V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><path d="m15.48 12.89 1.51 8.53a.5.5 0 0 1-.81.47l-3.58-2.69a1 1 0 0 0-1.2 0l-3.59 2.69a.5.5 0 0 1-.81-.47l1.51-8.53"/><circle cx="12" cy="8" r="6"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-money" viewBox="0 0 24 24"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01"/><path d="M18 12h.01"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M21.42 10.92a1 1 0 0 0-.02-1.84L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.83l8.57 3.91a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+</svg>
+
+<!-- ===================== HEADER ===================== -->
+<header>
+  <div class="wrap nav">
+    <a href="#inicio" class="brand" aria-label="Inicio">
+      <span class="sello" aria-hidden="true"><svg class="ico"><use href="#i-leaf"/></svg></span>
+      <span><b>ASOCAMLUZ</b><small>Historia con Fondo Emprender</small></span>
+    </a>
+    <nav class="menu" id="menu">
+      <a href="#historia">La historia</a>
+      <a href="#galeria">Galería</a>
+      <a href="#videos">Videos</a>
+      <a href="#voces">Voces</a>
+      <a href="#contacto" class="btn btn--sena" data-contact>Contáctanos</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="eyebrow">Fondo Emprender · SENA</span>
+      <h1>De la semilla <span class="acc">a la empresa</span>.</h1>
+      <p class="lead">Esta es la historia de cómo el Fondo Emprender del SENA llegó a nuestra asociación campesina y convirtió el trabajo de la tierra en negocios formales que hoy sostienen a decenas de familias.</p>
+      <div class="hero-cta">
+        <a href="#historia" class="btn btn--sena">Ver la historia <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a href="#galeria" class="btn btn--outline">Ver galería</a>
+      </div>
+    </div>
+
+    <!-- FOTO PRINCIPAL: reemplaza el src por tu foto -->
+    <figure class="frame hero-photo reveal">
+      <img src="fotos/portada.jpg" alt="Familias de la asociación" onerror="this.style.display='none'">
+      <span class="note"><svg class="ico"><use href="#i-camera"/></svg><small>Foto de portada · fotos/portada.jpg</small></span>
+    </figure>
+  </div>
+</section>
+
+<!-- ===================== ALIADOS ===================== -->
+<div class="aliados">
+  <div class="wrap">
+    <span class="tag">Con el respaldo de</span>
+    <span class="aliado"><span class="dot"></span>SENA</span>
+    <span class="aliado"><span class="dot"></span>Fondo Emprender</span>
+    <span class="aliado"><span class="dot"></span>Alcaldía Municipal</span>
+    <span class="aliado"><span class="dot"></span>Gobernación</span>
+  </div>
+</div>
+
+<!-- ===================== ANTES / DESPUÉS ===================== -->
+<section class="antesdespues" id="cambio">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="kicker">El cambio</p>
+      <h2>Lo que cambió en la asociación</h2>
+      <p>Un mismo campo, dos momentos. Así se ve la diferencia que hizo el acompañamiento del Fondo Emprender.</p>
+    </div>
+    <div class="ad-grid">
+      <article class="ad antes reveal">
+        <figure class="frame"><img src="fotos/antes.jpg" alt="Antes" onerror="this.style.display='none'"><span class="note"><svg class="ico"><use href="#i-image"/></svg><small>fotos/antes.jpg</small></span></figure>
+        <div class="ad-body">
+          <span class="badge">Antes</span>
+          <h3>Producción dispersa y mal pagada</h3>
+          <p>Cada familia vendía por su lado, sin marca, sin precio justo y dependiendo del intermediario para llegar al mercado.</p>
+        </div>
+      </article>
+      <article class="ad hoy reveal">
+        <figure class="frame"><img src="fotos/despues.jpg" alt="Hoy" onerror="this.style.display='none'"><span class="note"><svg class="ico"><use href="#i-image"/></svg><small>fotos/despues.jpg</small></span></figure>
+        <div class="ad-body">
+          <span class="badge">Hoy</span>
+          <h3>Una empresa rural formal</h3>
+          <p>Con el capital semilla y la formación del SENA, la asociación produce con estándares, vende en conjunto y tiene su propia marca.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== IMPACTO ===================== -->
+<section class="impacto" id="impacto">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="kicker">En números</p>
+      <h2>El resultado del proyecto</h2>
+    </div>
+    <div class="stats">
+      <div class="stat reveal"><svg class="ico"><use href="#i-users"/></svg><div class="num" data-count="120">0</div><div class="lbl">Familias beneficiadas</div></div>
+      <div class="stat reveal"><svg class="ico"><use href="#i-money"/></svg><div class="num"><small>$</small><span data-count="80">0</span><small>M</small></div><div class="lbl">Capital semilla invertido</div></div>
+      <div class="stat reveal"><svg class="ico"><use href="#i-award"/></svg><div class="num"><span data-count="14">0</span></div><div class="lbl">Empleos formales creados</div></div>
+      <div class="stat reveal"><svg class="ico"><use href="#i-calendar"/></svg><div class="num"><span data-count="3">0</span></div><div class="lbl">Años de acompañamiento</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HISTORIA (capítulos) ===================== -->
+<section class="historia" id="historia">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">La historia, paso a paso</p>
+      <h2>Cómo pasó, capítulo a capítulo</h2>
+      <p>El camino que recorrimos junto al Fondo Emprender, contado con las fotos de cada momento.</p>
+    </div>
+
+    <article class="chapter reveal">
+      <figure class="frame"><img src="fotos/cap1.jpg" alt="La idea" onerror="this.style.display='none'"><span class="note"><svg class="ico"><use href="#i-image"/></svg><small>fotos/cap1.jpg</small></span></figure>
+      <div class="txt">
+        <span class="yr"><svg class="ico"><use href="#i-calendar"/></svg>2021 · El comienzo</span>
+        <h3>Una idea nacida en la vereda</h3>
+        <p>Un grupo de productores se reunió cansado de vender barato. Soñaban con transformar su cosecha en un producto con valor agregado, pero les faltaba el capital y el conocimiento para arrancar.</p>
+      </div>
+    </article>
+
+    <article class="chapter reveal">
+      <figure class="frame"><img src="fotos/cap2.jpg" alt="La convocatoria" onerror="this.style.display='none'"><span class="note"><svg class="ico"><use href="#i-image"/></svg><small>fotos/cap2.jpg</small></span></figure>
+      <div class="txt">
+        <span class="yr"><svg class="ico"><use href="#i-calendar"/></svg>2022 · El plan de negocio</span>
+        <h3>Tocamos la puerta del Fondo Emprender</h3>
+        <p>Con asesoría del SENA formulamos el plan de negocio y nos presentamos a la convocatoria. Fueron meses de talleres, cuentas y aprender a pensar como empresa sin dejar de ser campo.</p>
+      </div>
+    </article>
+
+    <article class="chapter reveal">
+      <figure class="frame"><img src="fotos/cap3.jpg" alt="El capital" onerror="this.style.display='none'"><span class="note"><svg class="ico"><use href="#i-image"/></svg><small>fotos/cap3.jpg</small></span></figure>
+      <div class="txt">
+        <span class="yr"><svg class="ico"><use href="#i-calendar"/></svg>2023 · El capital semilla</span>
+        <h3>Llegó la aprobación</h3>
+        <p>El Fondo Emprender aprobó el capital semilla condonable. Con esos recursos compramos equipos, adecuamos la planta y pusimos en marcha la transformación de nuestros productos.</p>
+      </div>
+    </article>
+
+    <article class="chapter reveal">
+      <figure class="frame"><img src="fotos/cap4.jpg" alt="Hoy" onerror="this.style.display='none'"><span class="note"><svg class="ico"><use href="#i-image"/></svg><small>fotos/cap4.jpg</small></span></figure>
+      <div class="txt">
+        <span class="yr"><svg class="ico"><use href="#i-calendar"/></svg>2024 · La empresa en marcha</span>
+        <h3>Hoy somos una empresa del campo</h3>
+        <p>Cumplimos las metas, generamos empleo formal y nuestra marca ya está en el mercado. El acompañamiento sigue, y la historia apenas comienza a dar frutos.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ===================== GALERÍA ===================== -->
+<section class="galeria" id="galeria">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Galería</p>
+      <h2>Momentos del proceso</h2>
+      <p>Toca cualquier foto para verla en grande. Reemplaza los archivos de la carpeta <b>fotos/</b> por las tuyas.</p>
+    </div>
+    <div class="grid-fotos" id="galeriaGrid">
+      <!-- Cada .shot abre en el lightbox. data-full = imagen grande -->
+      <figure class="frame shot wide" data-full="fotos/g1.jpg"><img src="fotos/g1.jpg" alt="" onerror="this.style.display='none'"><span class="note"><svg class="ico"><use href="#i-image"/></svg><small>fotos/g1.jpg</small></span></figure>
+      <figure class="frame shot" data-full="fotos/g2.jpg"><img src="fotos/g2.jpg" alt="" onerror="this.style.display='none'"><span class="note"><svg class="ico"><use href="#i-image"/></svg><small>g2</small></span></figure>
+      <figure class="frame shot" data-full="fotos/g3.jpg"><img src="fotos/g3.jpg" alt="" onerror="this.style.display='none'"><span class="note"><svg class="ico"><use href="#i-image"/></svg><small>g3</small></span></figure>
+      <figure class="frame shot" data-full="fotos/g4.jpg"><img src="fotos/g4.jpg" alt="" onerror="this.style.display='none'"><span class="note"><svg class="ico"><use href="#i-image"/></svg><small>g4</small></span></figure>
+      <figure class="frame shot" data-full="fotos/g5.jpg"><img src="fotos/g5.jpg" alt="" onerror="this.style.display='none'"><span class="note"><svg class="ico"><use href="#i-image"/></svg><small>g5</small></span></figure>
+      <figure class="frame shot" data-full="fotos/g6.jpg"><img src="fotos/g6.jpg" alt="" onerror="this.style.display='none'"><span class="note"><svg class="ico"><use href="#i-image"/></svg><small>g6</small></span></figure>
+      <figure class="frame shot wide" data-full="fotos/g7.jpg"><img src="fotos/g7.jpg" alt="" onerror="this.style.display='none'"><span class="note"><svg class="ico"><use href="#i-image"/></svg><small>fotos/g7.jpg</small></span></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== VIDEOS ===================== -->
+<section class="videos" id="videos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">En video</p>
+      <h2>La historia, contada por su gente</h2>
+      <p>Una selección de nuestros videos. Míralos todos en el portal completo, con documentales, testimonios y reels.</p>
+    </div>
+
+    <!-- Render dinámico desde src/js/data/videos.js (destacados) -->
+    <div id="homeVideos" class="home-videos reveal"></div>
+
+    <div class="videos-cta reveal">
+      <a href="videos.html" class="btn btn--sena">Ver todos los videos <svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== VOCES ===================== -->
+<section class="voces" id="voces">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">Historias de vida</p>
+      <h2>La voz de quienes lo vivieron</h2>
+    </div>
+    <div class="voces-grid">
+      <article class="voz reveal">
+        <svg class="ico qico"><use href="#i-quote"/></svg>
+        <blockquote>"Antes vendía mi cosecha como podía. Hoy tengo un sueldo y mi nombre en una empresa que es de todos."</blockquote>
+        <div class="persona">
+          <figure class="frame avatar"><img src="fotos/persona1.jpg" alt="" onerror="this.style.display='none'"></figure>
+          <div><b>Nombre del asociado</b><span>Línea de frutales</span></div>
+        </div>
+      </article>
+      <article class="voz reveal">
+        <svg class="ico qico"><use href="#i-quote"/></svg>
+        <blockquote>"El SENA no solo nos dio plata, nos enseñó a manejarla. Eso fue lo que de verdad cambió todo."</blockquote>
+        <div class="persona">
+          <figure class="frame avatar"><img src="fotos/persona2.jpg" alt="" onerror="this.style.display='none'"></figure>
+          <div><b>Nombre de la asociada</b><span>Agroindustria</span></div>
+        </div>
+      </article>
+      <article class="voz reveal">
+        <svg class="ico qico"><use href="#i-quote"/></svg>
+        <blockquote>"Mis hijos ya no quieren irse del campo. Aquí ahora hay futuro, y eso no tiene precio."</blockquote>
+        <div class="persona">
+          <figure class="frame avatar"><img src="fotos/persona3.jpg" alt="" onerror="this.style.display='none'"></figure>
+          <div><b>Nombre del asociado</b><span>Representante legal</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GRACIAS ===================== -->
+<section class="gracias" id="gracias">
+  <div class="wrap">
+    <div class="box reveal">
+      <svg class="ico ico-top"><use href="#i-heart"/></svg>
+      <h2>Gracias por creer en el campo</h2>
+      <p>Esta historia no habría sido posible sin el Fondo Emprender del SENA y cada aliado que apostó por nosotros. Lo que sembraron en nuestra asociación hoy da frutos, empleo y esperanza para el territorio.</p>
+      <div class="firmas">
+        <span class="firma"><span class="dot"></span>SENA</span>
+        <span class="firma"><span class="dot"></span>Fondo Emprender</span>
+        <span class="firma"><span class="dot"></span>ASOCAMLUZ</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer id="contacto">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#inicio" class="brand">
+          <span class="sello" aria-hidden="true"><svg class="ico"><use href="#i-leaf"/></svg></span>
+          <span><b>ASOCAMLUZ</b><small>Productores Campesinos</small></span>
+        </a>
+        <p class="desc">Asociación campesina beneficiaria del Fondo Emprender del SENA. Esta página recoge nuestra historia de transformación.</p>
+      </div>
+      <div>
+        <h4>Recorrido</h4>
+        <ul>
+          <li><a href="#cambio">El cambio</a></li>
+          <li><a href="#historia">La historia</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#voces">Voces</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><svg class="ico"><use href="#i-pin"/></svg><span>Fundación, Magdalena</span></li>
+          <li><svg class="ico"><use href="#i-phone"/></svg><a href="tel:+573000000000">+57 300 000 0000</a></li>
+          <li><svg class="ico"><use href="#i-mail"/></svg><a href="mailto:contacto@asocamluz.org">contacto@asocamluz.org</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="anio"></span> ASOCAMLUZ. Todos los derechos reservados.</span>
+      <span>Hecho con orgullo campesino</span>
+    </div>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <button class="close" id="lbClose" aria-label="Cerrar"><svg class="ico"><use href="#i-close"/></svg></button>
+  <img id="lbImg" src="" alt="">
+</div>
+
+<!-- MODAL DE CONTACTO -->
+<div class="cmodal" id="cmodal" role="dialog" aria-modal="true" aria-label="Contáctanos">
+  <div class="cmodal-box">
+    <aside class="cmodal-aside">
+      <h3>Hablemos</h3>
+      <p>¿Quieres conocer más sobre la asociación o nuestros productos? Escríbenos.</p>
+      <ul>
+        <li><svg class="ico"><use href="#i-pin"/></svg><span>Fundación, Magdalena</span></li>
+        <li><svg class="ico"><use href="#i-phone"/></svg><a href="tel:+573000000000">+57 300 000 0000</a></li>
+        <li><svg class="ico"><use href="#i-mail"/></svg><a href="mailto:contacto@asocamluz.org">contacto@asocamluz.org</a></li>
+      </ul>
+    </aside>
+    <div class="cmodal-form">
+      <button class="cmodal-close" data-cclose aria-label="Cerrar"><svg class="ico"><use href="#i-close"/></svg></button>
+      <form id="cform" novalidate>
+        <h3>Escríbenos</h3>
+        <p class="sub">Completa el formulario y te responderemos pronto.</p>
+        <div class="field"><label for="c-nombre">Nombre</label><input id="c-nombre" name="nombre" type="text" required autocomplete="name"></div>
+        <div class="field"><label for="c-correo">Correo</label><input id="c-correo" name="correo" type="email" required autocomplete="email"></div>
+        <div class="field"><label for="c-tel">Teléfono <span style="font-weight:400;color:var(--tinta-soft)">(opcional)</span></label><input id="c-tel" name="telefono" type="tel" autocomplete="tel"></div>
+        <div class="field"><label for="c-msg">Mensaje</label><textarea id="c-msg" name="mensaje" required></textarea></div>
+        <button type="submit" class="btn btn--sena">Enviar mensaje <svg class="ico"><use href="#i-arrow"/></svg></button>
+      </form>
+      <div class="cmodal-ok" id="cok">
+        <svg class="ico"><use href="#i-check"/></svg>
+        <h3>¡Gracias!</h3>
+        <p>Se abrió tu aplicación de correo con el mensaje listo para enviar. Si no se abrió, escríbenos a contacto@asocamluz.org</p>
+        <button class="btn btn--outline" data-cclose>Cerrar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
